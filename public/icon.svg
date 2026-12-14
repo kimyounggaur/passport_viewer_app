@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#368854" />
+      <stop offset="100%" stop-color="#255f3b" />
+    </linearGradient>
+    <linearGradient id="leather" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#384d96" />
+      <stop offset="100%" stop-color="#223062" />
+    </linearGradient>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f4fb" />
+      <stop offset="50%" stop-color="#b8c3e0" />
+      <stop offset="100%" stop-color="#eef2fc" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect x="116" y="64" width="280" height="384" rx="22" fill="url(#leather)" stroke="#4c64b4" stroke-width="4" />
+  <line x1="142" y1="66" x2="142" y2="446" stroke="#1b264e" stroke-width="5" opacity="0.65" />
+  <text x="260" y="130" text-anchor="middle" fill="url(#foil)" font-family="Arial Black, sans-serif" font-size="28" letter-spacing="1.5">BUILDER</text>
+  <text x="260" y="160" text-anchor="middle" fill="url(#foil)" font-family="Arial Black, sans-serif" font-size="28" letter-spacing="1.5">PASSPORT</text>
+  <path d="M196 246 C196 218 218 202 246 202 L316 202 C332 202 338 220 324 232 L250 282 C226 298 196 280 196 246 Z" fill="url(#foil)" opacity="0.92" />
+  <path d="M324 294 C324 322 302 338 274 338 L204 338 C188 338 182 320 196 308 L270 258 C294 242 324 260 324 294 Z" fill="url(#foil)" opacity="0.88" />
+  <text x="260" y="408" text-anchor="middle" fill="url(#foil)" font-family="sans-serif" font-size="16" font-weight="700" opacity="0.9">AI STUDIO · 2026</text>
+</svg>
